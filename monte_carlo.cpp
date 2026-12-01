@@ -60,7 +60,7 @@ int main() {
         .sigma = 0.20,
         .T = 1.0
     };
-
+ 
     size_t num_sims = 50'000'000; // 50 Million Paths
 
     std::cout << "Running Monte Carlo Simulation (" << num_sims << " paths)...\n";
